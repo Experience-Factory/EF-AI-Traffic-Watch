@@ -1,7 +1,7 @@
 {
- "generated": "21 Dec 2026, 06:37",
- "asof": "2026-12-21",
- "asof_label": "Monday 21 December 2026",
+ "generated": "22 Dec 2026, 07:09",
+ "asof": "2026-12-22",
+ "asof_label": "Tuesday 22 December 2026",
  "week_label": "14 Dec - 20 Dec 2026",
  "week_number": 51,
  "detailed_months": [
@@ -950,15 +950,15 @@
    "nweeks": 1,
    "antwerp": {
     "ai_sessions": 255.0,
-    "sessions": 6309.0,
+    "sessions": 6306.0,
     "share": 4.04,
     "ai_revenue": 527.0,
-    "revenue": 19751.2,
+    "revenue": 19906.2,
     "ai_transactions": 3.0,
     "ai_key_events": 3.0,
     "ai_engagement": 78.0,
-    "engagement": 75.4,
-    "revenue_share": 2.67,
+    "engagement": 75.8,
+    "revenue_share": 2.65,
     "matomo_visits": 10587.0,
     "matomo_ai": 312.0,
     "coverage": 59.6,
@@ -982,7 +982,7 @@
     "ai_transactions": 0.0,
     "ai_key_events": 0.0,
     "ai_engagement": 72.2,
-    "engagement": 77.4,
+    "engagement": 77.6,
     "revenue_share": 0.0,
     "matomo_visits": 3998.0,
     "matomo_ai": 82.0,
@@ -999,15 +999,15 @@
     "bing_citations_weeks": 0
    },
    "all": {
-    "ai_sessions": 340.0,
-    "sessions": 9557.0,
-    "share": 3.56,
+    "ai_sessions": 339.0,
+    "sessions": 9553.0,
+    "share": 3.55,
     "ai_revenue": 527.0,
     "revenue": 37247.5,
     "ai_transactions": 3.0,
     "ai_key_events": 3.0,
-    "ai_engagement": 73.8,
-    "engagement": 72.1,
+    "ai_engagement": 73.7,
+    "engagement": 72.4,
     "revenue_share": 1.41
    },
    "money": {
@@ -1199,7 +1199,7 @@
  "sources": [
   {
    "source": "chatgpt.com",
-   "sessions": 1830
+   "sessions": 1829
   },
   {
    "source": "gemini.google.com",
@@ -1227,15 +1227,15 @@
   "nweeks": 1,
   "antwerp": {
    "ai_sessions": 255.0,
-   "sessions": 6309.0,
+   "sessions": 6306.0,
    "share": 4.04,
    "ai_revenue": 527.0,
-   "revenue": 19751.2,
+   "revenue": 19906.2,
    "ai_transactions": 3.0,
    "ai_key_events": 3.0,
    "ai_engagement": 78.0,
-   "engagement": 75.4,
-   "revenue_share": 2.67,
+   "engagement": 75.8,
+   "revenue_share": 2.65,
    "matomo_visits": 10587.0,
    "matomo_ai": 312.0,
    "coverage": 59.6,
@@ -1259,7 +1259,7 @@
    "ai_transactions": 0.0,
    "ai_key_events": 0.0,
    "ai_engagement": 72.2,
-   "engagement": 77.4,
+   "engagement": 77.6,
    "revenue_share": 0.0,
    "matomo_visits": 3998.0,
    "matomo_ai": 82.0,
@@ -1276,15 +1276,15 @@
    "bing_citations_weeks": 0
   },
   "all": {
-   "ai_sessions": 340.0,
-   "sessions": 9557.0,
-   "share": 3.56,
+   "ai_sessions": 339.0,
+   "sessions": 9553.0,
+   "share": 3.55,
    "ai_revenue": 527.0,
    "revenue": 37247.5,
    "ai_transactions": 3.0,
    "ai_key_events": 3.0,
-   "ai_engagement": 73.8,
-   "engagement": 72.1,
+   "ai_engagement": 73.7,
+   "engagement": 72.4,
    "revenue_share": 1.41
   },
   "money": {
