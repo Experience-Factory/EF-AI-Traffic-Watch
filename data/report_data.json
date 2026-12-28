@@ -1,9 +1,9 @@
 {
- "generated": "27 Dec 2026, 06:43",
- "asof": "2026-12-27",
- "asof_label": "Sunday 27 December 2026",
- "week_label": "14 Dec - 20 Dec 2026",
- "week_number": 51,
+ "generated": "28 Dec 2026, 07:34",
+ "asof": "2026-12-28",
+ "asof_label": "Monday 28 December 2026",
+ "week_label": "21 Dec - 27 Dec 2026",
+ "week_number": 52,
  "detailed_months": [
   "Nov 2026",
   "Dec 2026"
@@ -1017,6 +1017,83 @@
     "share": 1.41,
     "ai_transactions": 3.0
    }
+  },
+  {
+   "label": "W52",
+   "sub": "21 Dec",
+   "kind": "week",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "nweeks": 1,
+   "antwerp": {
+    "ai_sessions": 387.0,
+    "sessions": 7681.0,
+    "share": 5.04,
+    "ai_revenue": 1182.0,
+    "revenue": 32893.3,
+    "ai_transactions": 7.0,
+    "ai_key_events": 7.0,
+    "ai_engagement": 79.6,
+    "engagement": 74.1,
+    "revenue_share": 3.59,
+    "matomo_visits": 12966.0,
+    "matomo_ai": 469.0,
+    "coverage": 59.2,
+    "b2b": {
+     "ai_views": 11.0,
+     "ai_sessions": 10.0,
+     "ai_entrances": 0.0,
+     "views": 121.0
+    },
+    "gai_impressions": null,
+    "gai_impressions_weeks": 0,
+    "bing_citations": null,
+    "bing_citations_weeks": 0
+   },
+   "eupen": {
+    "ai_sessions": 75.0,
+    "sessions": 2851.0,
+    "share": 2.63,
+    "ai_revenue": 0.0,
+    "revenue": 16967.0,
+    "ai_transactions": 0.0,
+    "ai_key_events": 0.0,
+    "ai_engagement": 76.0,
+    "engagement": 75.1,
+    "revenue_share": 0.0,
+    "matomo_visits": 5445.0,
+    "matomo_ai": 94.0,
+    "coverage": 52.4,
+    "b2b": {
+     "ai_views": 0.0,
+     "ai_sessions": 0.0,
+     "ai_entrances": 0.0,
+     "views": 0.0
+    },
+    "gai_impressions": null,
+    "gai_impressions_weeks": 0,
+    "bing_citations": null,
+    "bing_citations_weeks": 0
+   },
+   "all": {
+    "ai_sessions": 476.0,
+    "sessions": 11843.0,
+    "share": 4.02,
+    "ai_revenue": 1182.0,
+    "revenue": 58017.0,
+    "ai_transactions": 7.0,
+    "ai_key_events": 7.0,
+    "ai_engagement": 77.1,
+    "engagement": 71.0,
+    "revenue_share": 2.04
+   },
+   "money": {
+    "ai_revenue_venues": 1182.0,
+    "ai_revenue": 1182.0,
+    "online_revenue": 58017.0,
+    "share": 2.04,
+    "ai_transactions": 7.0
+   }
   }
  ],
  "b2b_detail": [
@@ -1025,52 +1102,52 @@
    "venue": "antwerp",
    "page": "/antwerp/teambuilding/",
    "lang": "EN",
-   "ai_views": 46,
-   "ai_sessions": 41,
+   "ai_views": 49,
+   "ai_sessions": 45,
    "ai_entrances": 6,
-   "views": 2302,
-   "share": 2.0,
+   "views": 2344,
+   "share": 2.09,
    "last_week_ai_views": 3,
-   "last_week_views": 84
+   "last_week_views": 42
   },
   {
    "group": "Antwerp - Teambuilding hub",
    "venue": "antwerp",
    "page": "/antwerp/nl/teambuilding/",
    "lang": "NL",
-   "ai_views": 80,
-   "ai_sessions": 69,
+   "ai_views": 84,
+   "ai_sessions": 71,
    "ai_entrances": 8,
-   "views": 5008,
-   "share": 1.6,
-   "last_week_ai_views": 0,
-   "last_week_views": 107
+   "views": 5053,
+   "share": 1.66,
+   "last_week_ai_views": 4,
+   "last_week_views": 45
   },
   {
    "group": "Antwerp - Bedrijfsevent / business events",
    "venue": "antwerp",
    "page": "/antwerp/business-events/",
    "lang": "EN",
-   "ai_views": 30,
-   "ai_sessions": 26,
+   "ai_views": 33,
+   "ai_sessions": 29,
    "ai_entrances": 2,
-   "views": 1881,
-   "share": 1.59,
-   "last_week_ai_views": 0,
-   "last_week_views": 24
+   "views": 1895,
+   "share": 1.74,
+   "last_week_ai_views": 3,
+   "last_week_views": 14
   },
   {
    "group": "Antwerp - Bedrijfsevent / business events",
    "venue": "antwerp",
    "page": "/antwerp/nl/bedrijfsevent/",
    "lang": "NL",
-   "ai_views": 21,
-   "ai_sessions": 23,
+   "ai_views": 22,
+   "ai_sessions": 24,
    "ai_entrances": 3,
-   "views": 1159,
-   "share": 1.81,
+   "views": 1172,
+   "share": 1.88,
    "last_week_ai_views": 1,
-   "last_week_views": 21
+   "last_week_views": 13
   },
   {
    "group": "Antwerp - Bedrijfsevent / business events",
@@ -1132,10 +1209,10 @@
    "ai_views": 3,
    "ai_sessions": 2,
    "ai_entrances": 0,
-   "views": 519,
-   "share": 0.58,
+   "views": 522,
+   "share": 0.57,
    "last_week_ai_views": 0,
-   "last_week_views": 8
+   "last_week_views": 3
   },
   {
    "group": "Antwerp - Menu entry & legacy B2B pages",
@@ -1145,10 +1222,10 @@
    "ai_views": 11,
    "ai_sessions": 7,
    "ai_entrances": 1,
-   "views": 329,
-   "share": 3.34,
+   "views": 333,
+   "share": 3.3,
    "last_week_ai_views": 0,
-   "last_week_views": 0
+   "last_week_views": 4
   },
   {
    "group": "Eupen - Business event & teambuilding",
@@ -1199,11 +1276,11 @@
  "sources": [
   {
    "source": "chatgpt.com",
-   "sessions": 1829
+   "sessions": 2303
   },
   {
    "source": "gemini.google.com",
-   "sessions": 3
+   "sessions": 5
   },
   {
    "source": "openai",
@@ -1219,6 +1296,83 @@
   }
  ],
  "last": {
+  "label": "W52",
+  "sub": "21 Dec",
+  "kind": "week",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "nweeks": 1,
+  "antwerp": {
+   "ai_sessions": 387.0,
+   "sessions": 7681.0,
+   "share": 5.04,
+   "ai_revenue": 1182.0,
+   "revenue": 32893.3,
+   "ai_transactions": 7.0,
+   "ai_key_events": 7.0,
+   "ai_engagement": 79.6,
+   "engagement": 74.1,
+   "revenue_share": 3.59,
+   "matomo_visits": 12966.0,
+   "matomo_ai": 469.0,
+   "coverage": 59.2,
+   "b2b": {
+    "ai_views": 11.0,
+    "ai_sessions": 10.0,
+    "ai_entrances": 0.0,
+    "views": 121.0
+   },
+   "gai_impressions": null,
+   "gai_impressions_weeks": 0,
+   "bing_citations": null,
+   "bing_citations_weeks": 0
+  },
+  "eupen": {
+   "ai_sessions": 75.0,
+   "sessions": 2851.0,
+   "share": 2.63,
+   "ai_revenue": 0.0,
+   "revenue": 16967.0,
+   "ai_transactions": 0.0,
+   "ai_key_events": 0.0,
+   "ai_engagement": 76.0,
+   "engagement": 75.1,
+   "revenue_share": 0.0,
+   "matomo_visits": 5445.0,
+   "matomo_ai": 94.0,
+   "coverage": 52.4,
+   "b2b": {
+    "ai_views": 0.0,
+    "ai_sessions": 0.0,
+    "ai_entrances": 0.0,
+    "views": 0.0
+   },
+   "gai_impressions": null,
+   "gai_impressions_weeks": 0,
+   "bing_citations": null,
+   "bing_citations_weeks": 0
+  },
+  "all": {
+   "ai_sessions": 476.0,
+   "sessions": 11843.0,
+   "share": 4.02,
+   "ai_revenue": 1182.0,
+   "revenue": 58017.0,
+   "ai_transactions": 7.0,
+   "ai_key_events": 7.0,
+   "ai_engagement": 77.1,
+   "engagement": 71.0,
+   "revenue_share": 2.04
+  },
+  "money": {
+   "ai_revenue_venues": 1182.0,
+   "ai_revenue": 1182.0,
+   "online_revenue": 58017.0,
+   "share": 2.04,
+   "ai_transactions": 7.0
+  }
+ },
+ "prev": {
   "label": "W51",
   "sub": "14 Dec",
   "kind": "week",
@@ -1295,83 +1449,6 @@
    "ai_transactions": 3.0
   }
  },
- "prev": {
-  "label": "W50",
-  "sub": "07 Dec",
-  "kind": "week",
-  "start": "2026-12-07",
-  "end": "2026-12-13",
-  "nweeks": 1,
-  "antwerp": {
-   "ai_sessions": 216.0,
-   "sessions": 5500.0,
-   "share": 3.93,
-   "ai_revenue": 112.0,
-   "revenue": 16463.1,
-   "ai_transactions": 2.0,
-   "ai_key_events": 2.0,
-   "ai_engagement": 72.2,
-   "engagement": 74.8,
-   "revenue_share": 0.68,
-   "matomo_visits": 10376.0,
-   "matomo_ai": 322.0,
-   "coverage": 53.0,
-   "b2b": {
-    "ai_views": 1.0,
-    "ai_sessions": 1.0,
-    "ai_entrances": 0.0,
-    "views": 241.0
-   },
-   "gai_impressions": null,
-   "gai_impressions_weeks": 0,
-   "bing_citations": null,
-   "bing_citations_weeks": 0
-  },
-  "eupen": {
-   "ai_sessions": 41.0,
-   "sessions": 1802.0,
-   "share": 2.28,
-   "ai_revenue": 0.0,
-   "revenue": 5690.0,
-   "ai_transactions": 0.0,
-   "ai_key_events": 0.0,
-   "ai_engagement": 78.0,
-   "engagement": 76.2,
-   "revenue_share": 0.0,
-   "matomo_visits": 3844.0,
-   "matomo_ai": 59.0,
-   "coverage": 46.9,
-   "b2b": {
-    "ai_views": 0.0,
-    "ai_sessions": 0.0,
-    "ai_entrances": 0.0,
-    "views": 0.0
-   },
-   "gai_impressions": null,
-   "gai_impressions_weeks": 0,
-   "bing_citations": null,
-   "bing_citations_weeks": 0
-  },
-  "all": {
-   "ai_sessions": 269.0,
-   "sessions": 8150.0,
-   "share": 3.3,
-   "ai_revenue": 112.0,
-   "revenue": 30933.6,
-   "ai_transactions": 2.0,
-   "ai_key_events": 2.0,
-   "ai_engagement": 69.9,
-   "engagement": 71.0,
-   "revenue_share": 0.36
-  },
-  "money": {
-   "ai_revenue_venues": 112.0,
-   "ai_revenue": 112.0,
-   "online_revenue": 30933.6,
-   "share": 0.36,
-   "ai_transactions": 2.0
-  }
- },
  "baseline": {
   "antwerp": 114.2,
   "eupen": 22.2,
@@ -1386,8 +1463,8 @@
   "eupen": "2026-10-27"
  },
  "matomo_through": {
-  "antwerp": "2026-12-20",
-  "eupen": "2026-12-20"
+  "antwerp": "2026-12-27",
+  "eupen": "2026-12-27"
  },
  "bing_pages": [
   {
@@ -1400,11 +1477,11 @@
   "antwerp": [
    {
     "name": "ChatGPT",
-    "sessions": 4410,
-    "share": 99.2,
-    "last_week": 255,
-    "revenue": 4261.5,
-    "transactions": 29,
+    "sessions": 4796,
+    "share": 99.3,
+    "last_week": 386,
+    "revenue": 5443.5,
+    "transactions": 36,
     "sources": [
      "chatgpt.com",
      "openai"
@@ -1413,7 +1490,7 @@
    {
     "name": "Copilot",
     "sessions": 16,
-    "share": 0.4,
+    "share": 0.3,
     "last_week": 0,
     "revenue": 0.0,
     "transactions": 0,
@@ -1423,9 +1500,9 @@
    },
    {
     "name": "Gemini",
-    "sessions": 13,
+    "sessions": 14,
     "share": 0.3,
-    "last_week": 0,
+    "last_week": 1,
     "revenue": 0.0,
     "transactions": 0,
     "sources": [
@@ -1459,9 +1536,9 @@
   "eupen": [
    {
     "name": "ChatGPT",
-    "sessions": 841,
-    "share": 97.6,
-    "last_week": 71,
+    "sessions": 915,
+    "share": 97.7,
+    "last_week": 74,
     "revenue": 1199.0,
     "transactions": 6,
     "sources": [
@@ -1470,7 +1547,7 @@
    },
    {
     "name": "Gemini",
-    "sessions": 10,
+    "sessions": 11,
     "share": 1.2,
     "last_week": 1,
     "revenue": 0.0,
